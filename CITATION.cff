@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use TrenchWise Measure in your research, please cite it as below."
+title: "TrenchWise Measure: automatic trench-width measurement for SEM top-view images"
+type: software
+authors:
+  - family-names: "Miyagishi"
+    given-names: "Taichi"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/taichi-miya/TrenchWise-Measure"
+keywords:
+  - SEM
+  - image analysis
+  - FIB trench
+  - width measurement
+  - irradiation-induced viscous flow

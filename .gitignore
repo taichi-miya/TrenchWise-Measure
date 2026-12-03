@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# results written by the app / アプリが書き出す結果
+*.csv
+*.pdf
+*.log
+
+# local only (never publish) / 手元だけ
+.superpowers/
+validation/
+scale_memory.json
+tools/vendor/
+tests/test_private_*.py

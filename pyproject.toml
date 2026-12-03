@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trenchwise-measure"
+version = "1.0.0"
+description = "Automatic trench-width measurement for SEM top-view images (scale-bar OCR, sub-pixel edges, pre/post matching)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "scikit-image>=0.21",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "Pillow>=10.0",
+    "reportlab>=4.0",
+]
+keywords = ["SEM", "microscopy", "image analysis", "FIB", "trench", "width measurement", "materials science"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyinstaller>=6.0"]
+
+[project.scripts]
+trenchwise = "trenchwise.cli:main"
+
+[project.gui-scripts]
+trenchwise-gui = "trenchwise.gui:main"
+
+[tool.setuptools]
+packages = ["trenchwise"]
+
+[tool.setuptools.package-data]
+trenchwise = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

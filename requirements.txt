@@ -1,0 +1,12 @@
+# Runtime / 実行に必要なもの（pip install -e . でも入る）
+numpy>=1.24
+opencv-python>=4.8
+scikit-image>=0.21
+scipy>=1.11
+pandas>=2.0
+Pillow>=10.0
+reportlab>=4.0
+
+# Development / 開発用
+pytest>=8.0
+pyinstaller>=6.0
